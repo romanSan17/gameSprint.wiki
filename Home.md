@@ -6,24 +6,24 @@ Eesmärk: Luua mängu põhifunktsionaalsus, kus kasutaja saab jälgida oma seisu
 Ülesanded:
 
  ### Luua klass Player, millel on järgmised atribuudid:
-health = 100
-energy = 100
-food = 3
+health = 100,
+energy = 100,
+food = 3,
 day = 1
 
  ### Luua meetod show_state(), mis kuvab konsoolis:
-tervise (health)
-energia (energy)
-toidu koguse (food)
-praeguse päeva (day)
+tervise (health),
+energia (energy),
+toidu koguse (food),
+praeguse päeva (day),
 
 ### Luua meetod rest(), mis:
-vähendab food väärtust 1 võrra
-suurendab health väärtust 10 võrra
+vähendab food väärtust 1 võrra,
+suurendab health väärtust 10 võrra,
 suurendab energy väärtust 10 võrra
 
  ### Rakendada põhiline mängutsükkel (game_loop), kus:
-kutsutakse välja show_state()
+kutsutakse välja show_state(),
 küsitakse mängijalt valik (nt: "rest" või "wait")
 
 pärast iga käiku suurendatakse day väärtust 1 võrra
