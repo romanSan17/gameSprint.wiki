@@ -52,8 +52,24 @@ door,
 event
 
 Vastava tegevuse korral kutsutakse välja sobiv funktsioon.
-## Sprint 3: Ellujäämismängu Pikendamine ja Valikute Täiustamine
-Eesmärk: lisada mängule süsteem, mille abil kasutaja saab mängu võita või kaotada.
-peamised funktsioonid:
-Dead() - kasutaja sureb, kui kõik elud on kadunud ja mäng algab uuesti
-Time() - taseme läbimise aeg on piiratud.
+
+## Sprint 3 – Mängu lõpetamine ja ajasurve lisamine
+Eesmärk: Lisada mängule võidu ja kaotuse tingimused ning piiratud ajaga tasemete läbimine.
+Ülesanded:
+
+ ### Luua funktsioon dead(), mis:
+kontrollib, kas health <= 0 või energy <= 0,
+kuvab sõnumi mängija surmast,
+lõpetab mängu
+
+ ### Luua funktsioon win(), mis:
+käivitub, kui day == 7,
+kuvab võidusõnumi,
+lõpetab mängu
+
+ ### Lisada muutuja turns_remaining = 3 iga päeva kohta
+vähendada väärtust 1 võrra iga käigu järel,
+kui turns_remaining == 0, käivitada trap(),
+kui päev muutub, taastada turns_remaining = 3
+
+ ### Lisada game_loop tsüklisse dead() ja win() funktsioonide väljakutsed iga tegevuse järel
