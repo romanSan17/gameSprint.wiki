@@ -19,6 +19,7 @@ praeguse päeva (day),
 
 ### Luua meetod rest(), mis:
 vähendab food väärtust 1 võrra,
+
 suurendab health väärtust 10 võrra,
 suurendab energy väärtust 10 võrra
 
