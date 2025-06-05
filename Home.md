@@ -32,21 +32,21 @@ pärast iga käiku suurendatakse day väärtust 1 võrra
 Eesmärk: Lisada mängule lõkse, juhuslikke sündmusi ja uste valik.
 Ülesanded:
 
- Luua funktsioon trap(), mis:
+ ### Luua funktsioon trap(), mis:
 vähendab health väärtust 20 võrra,
 vähendab energy väärtust 10 võrra,
 
- Luua funktsioon event(), mis:
+ ### Luua funktsioon event(), mis:
 50% tõenäosusega käivitab trap(),
 50% tõenäosusega suurendab food väärtust 1 võrra
 
- Luua funktsioon door(), mis:
+ ### Luua funktsioon door(), mis:
 kuvab kolm uksevalikut (1, 2, 3),
 genereerib ühe suvalise turvalise ukse numbri (1–3),
 vale ukse valimisel käivitab trap(),
 õige ukse valimisel suurendab day väärtust 1 võrra
 
- Täiendada game_loop funktsiooni, et mängija saaks valida tegevuse:
+ ### Täiendada game_loop funktsiooni, et mängija saaks valida tegevuse:
 rest,
 door,
 event
